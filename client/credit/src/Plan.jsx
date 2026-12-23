@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import './Plan.css'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000'
+const API = import.meta.env.VITE_API_URL
+  || (import.meta.env.PROD ? 'https://credit-plan.onrender.com' : 'http://localhost:5000')
 
 const inputs = [
   ['score', 'Current credit score (300–900)', 300, 900],

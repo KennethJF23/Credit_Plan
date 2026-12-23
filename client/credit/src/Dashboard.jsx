@@ -7,7 +7,8 @@ import WhatIf from './WhatIf.jsx'
 import ActionList from './ActionList.jsx'
 import './Dashboard.css'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:5000'
+const API = import.meta.env.VITE_API_URL
+  || (import.meta.env.PROD ? 'https://credit-plan.onrender.com' : 'http://localhost:5000')
 
 const links = [
   ['dashboard', 'Planner'],
