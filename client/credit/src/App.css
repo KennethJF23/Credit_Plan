@@ -96,3 +96,17 @@ footer { display: block; margin-top: 80px; padding: 56px 0; background: var(--in
   .card { min-height: 200px; }
   .stats, .features { grid-template-columns: 1fr; }
 }
+@media (max-width: 600px) {
+  .wrap { width: calc(100% - 28px); }
+  .nav { padding: 8px 8px 8px 16px; gap: 8px; }
+  .nav .brand { font-size: 1.2rem; }
+  .nav .btn { padding: 9px 14px; font-size: .85rem; white-space: nowrap; }
+  .hero { gap: 32px; padding: 28px 0 48px; }
+  .hero > * { min-width: 0; }
+  .actions { flex-direction: column; }
+  .actions .btn { width: 100%; text-align: center; }
+  .preview { padding: 28px 18px; box-shadow: 8px 8px 0 var(--lilac); }
+  .section { padding-top: 56px; }
+  .stats, .calc { padding: 24px 20px; }
+  .cta { margin-top: 64px; padding: 44px 18px; }
+}

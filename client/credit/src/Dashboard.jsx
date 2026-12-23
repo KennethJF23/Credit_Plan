@@ -34,7 +34,6 @@ export default function Dashboard({ route }) {
             <a key={id} href={`#/${id}`} aria-current={route === id ? 'page' : undefined}>{label}</a>
           ))}
         </nav>
-        <a href="#top">← Home</a>
       </header>
       <main>
         {route === 'dashboard' && <Plan form={form} setForm={setForm} plan={plan} setPlan={setPlan} />}

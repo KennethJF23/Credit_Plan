@@ -25,3 +25,21 @@
 .result-box p { margin-bottom: 4px; }
 .center { max-width: 480px; margin-inline: auto; text-align: center; }
 .center .fields { text-align: left; }
+@media (max-width: 760px) {
+  .dash { padding-top: 10px; }
+  .dash header { padding: 12px 14px; margin-bottom: 24px; border-radius: 24px; gap: 8px; }
+  .dash header nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .dash header nav a { flex: none; white-space: nowrap; padding: 7px 14px; font-size: .9rem; }
+  .dash h1 { font-size: 1.9rem; }
+  .plan-form, .panel, .result-box { padding: 18px; border-radius: 20px; }
+  .plan-grid { gap: 24px; }
+  .dash .btn { width: 100%; text-align: center; }
+}
+@media (min-width: 761px) {
+  .dash header nav { margin-left: auto; }
+}
