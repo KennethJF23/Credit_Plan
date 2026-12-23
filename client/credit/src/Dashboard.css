@@ -43,3 +43,4 @@
 @media (min-width: 761px) {
   .dash header nav { margin-left: auto; }
 }
+.dash main:has(> a.btn) { text-align: center; }
